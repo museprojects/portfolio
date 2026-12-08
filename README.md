@@ -38,7 +38,12 @@ ficam só no celular, sem cadastro e sem propaganda.
 |---|---|---|
 | <img src="imagens/contas-inicio.png" width="240" alt="Tela inicial com as luzes de cada conta"> | <img src="imagens/contas-conta.png" width="240" alt="Tela de uma conta com o vencimento"> | <img src="imagens/contas-aviso.png" width="240" alt="Notificação de vencimento"> |
 
-### Encontra — alertas de pessoas desaparecidas
+### Encontra — alertas de pessoas desaparecidas (em desenvolvimento)
+
+**Situação:** a lista de pessoas desaparecidas depende de autorização do governo;
+por enquanto os casos são exemplos fictícios. **Já ativos:** mapa de hospitais,
+UPAs e Conselhos Tutelares e os números oficiais de desaparecidos por estado,
+atualizados todo dia.
 
 Aplicativo independente (não é do governo), **somente leitura**, sem conta e sem
 rastreador, pensado para pessoas de idade: letra e botões grandes. A regra é usar
@@ -64,6 +69,10 @@ gerados no meu próprio computador, comparando modelos de imagem e vídeo no
 **ComfyUI** até escolher o que dava mais qualidade.
 
 Ferramentas: Claude Code, ComfyUI, FFmpeg, Playwright, Git.
+
+Para ver: [YouTube · Planeta Desenhos Musicais](https://www.youtube.com/@PlanetaDesenhosMusicais)
+(músicas infantis) e [TikTok · @lofiplay_8](https://www.tiktok.com/@lofiplay_8)
+(animações lofi).
 
 ### Central dos estúdios — painel para comandar os projetos
 
