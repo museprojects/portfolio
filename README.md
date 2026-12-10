@@ -22,21 +22,37 @@ O meu papel é o de dono do produto e de quem confere a entrega:
 
 ## Projetos
 
-### Contas em Dia — aplicativo Android para não esquecer contas
+### Tudo Verde: Contas a Pagar — aplicativo Android (Google Play)
 
-Cada conta (luz, água, internet...) tem 12 luzes, uma por mês: vermelha falta
-pagar, verde pago. Mostra o dia do vencimento, avisa 3 dias antes e no dia,
-guarda o comprovante (foto ou PDF) e faz backup de tudo em um arquivo. Os dados
-ficam só no celular, sem cadastro e sem propaganda.
+<img src="imagens/tudoverde-destaque.png" width="720" alt="Tudo Verde: suas contas do mês, todas em dia">
 
-- Feito com o **Claude Code**.
-- Passou por uma auditoria completa feita com a IA: privacidade das fotos
-  (remoção da localização GPS), backup adulterado, celular sem espaço,
-  acessibilidade.
+**Situação (dez/2026):** versão **1.0.0** enviada à Google Play para o **teste
+fechado** (a Play exige 12 testadores por 14 dias antes da loja aberta). A página
+da loja, a classificação (Livre) e a política de privacidade já estão prontas.
 
-| Início | Conta | Aviso no celular |
-|---|---|---|
-| <img src="imagens/contas-inicio.png" width="240" alt="Tela inicial com as luzes de cada conta"> | <img src="imagens/contas-conta.png" width="240" alt="Tela de uma conta com o vencimento"> | <img src="imagens/contas-aviso.png" width="240" alt="Notificação de vencimento"> |
+Abre e mostra na hora **quanto falta pagar no mês**, o que já foi pago e o que
+venceu. Em "Paguei" o app pergunta se a pessoa pagou tudo ou outro valor. Débito
+automático: lembra o dia e depois **pergunta** se o banco pagou (nunca marca
+sozinho). Aceita compras parceladas e contas de só alguns meses (IPTU, IPVA).
+Guarda o comprovante em foto ou PDF, recebido direto do app do banco pelo
+"Compartilhar", e mostra quanto foi pago no ano, mês a mês. **Sem internet, sem
+cadastro e sem anúncios**: os dados ficam no celular, com cópia de segurança em
+um arquivo.
+
+- Feito do zero com o **Claude Code**: a IA planejou, programou e testou; eu
+  defini as regras, usei no celular e aprovei cada versão.
+- **Qualidade:** 533 testes automáticos, auditoria final linha a linha antes da
+  loja e conferência automática de compatibilidade com Android 8.
+- **Publicação:** conta de desenvolvedor na Google Play, formulários de
+  segurança dos dados, página da loja escrita para ser encontrada na busca,
+  pacote assinado e teste fechado.
+- [Política de privacidade (pública)](https://museprojects.github.io/tudo-verde-privacidade/)
+
+| O mês | Pagou tudo? | Comprovantes | O ano |
+|---|---|---|---|
+| <img src="imagens/tudoverde-mes.png" width="200" alt="Tela do mês: quanto falta pagar, contas vencidas e próximas"> | <img src="imagens/tudoverde-pagar.png" width="200" alt="Ao tocar em Paguei, o app pergunta se pagou tudo ou outro valor"> | <img src="imagens/tudoverde-comprovantes.png" width="200" alt="Comprovantes em PDF guardados no mês"> | <img src="imagens/tudoverde-ano.png" width="200" alt="Quanto foi pago em cada mês do ano"> |
+
+As telas usam contas de exemplo.
 
 ### Encontra — alertas de pessoas desaparecidas (em desenvolvimento)
 
