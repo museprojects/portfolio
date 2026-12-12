@@ -61,7 +61,9 @@ As telas usam contas de exemplo.
 <img src="imagens/diacerto-destaque.png" width="720" alt="Dia Certo: cada lembrete, no dia certo. Sem internet, sem cadastro, sem anúncios">
 
 **Situação (dez/2026):** versão **1.1.0** em **análise na Google Play**, com
-política de privacidade e termos de uso publicados.
+política de privacidade e termos de uso publicados. A **1.2.0** já está pronta:
+visual novo nos 6 temas e "Todo dia" com os dias da semana, como num despertador.
+As telas abaixo são da 1.2.0.
 
 Um app só para tudo o que tem dia e hora: **tarefas de todo dia** (beber água,
 regar as plantas, com "Feito" no próprio aviso), **contas**, **CNH, passaporte e
@@ -86,7 +88,7 @@ cadastro e sem anúncios**: tudo fica só no celular.
 
 | Hoje | Todo dia | O que vai lembrar | Lembretes confiáveis |
 |---|---|---|---|
-| <img src="imagens/diacerto-hoje.png" width="200" alt="Tela Hoje: semana no alto e os lembretes do dia, com os botões Paguei e Feito"> | <img src="imagens/diacerto-todo-dia.png" width="200" alt="Tarefa de todo dia com os próximos horários e os últimos 7 dias"> | <img src="imagens/diacerto-o-que-lembrar.png" width="200" alt="Escolha do que lembrar: todo dia, ciclo, conta, documento, garantia, prova e outro"> | <img src="imagens/diacerto-lembretes-confiaveis.png" width="200" alt="Lembretes confiáveis: avisos ligados, aviso na hora certa e bateria liberada"> |
+| <img src="imagens/diacerto-hoje.png" width="200" alt="Tela Hoje: semana no alto e os lembretes do dia, com os botões Paguei e Feito"> | <img src="imagens/diacerto-todo-dia.png" width="200" alt="Todo dia: que horas, em quais dias (segunda, quarta e sexta) e até quando, com a frase que resume"> | <img src="imagens/diacerto-o-que-lembrar.png" width="200" alt="Escolha do que lembrar: todo dia, ciclo, conta, documento, garantia, prova e outro"> | <img src="imagens/diacerto-lembretes-confiaveis.png" width="200" alt="Lembretes confiáveis: avisos ligados, aviso na hora certa e bateria liberada"> |
 
 As telas usam dados de exemplo.
 
